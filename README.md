@@ -34,14 +34,5 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jai-mehndiratta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jai-mehndiratta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="155" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jai-mehndiratta&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff" width="95%" alt="Activity Graph" />
-</div>
-
-<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=100&section=footer" width="100%" />
 </div>
